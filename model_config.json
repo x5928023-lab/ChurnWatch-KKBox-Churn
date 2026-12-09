@@ -1,0 +1,347 @@
+{
+  "run_mode": "full",
+  "full_cloud_run": true,
+  "cutoff": "2017-03-01",
+  "features": [
+    "active_days_7d",
+    "total_plays_7d",
+    "sum_daily_unique_songs_7d",
+    "completed_plays_7d",
+    "short_plays_7d",
+    "active_days_14d",
+    "total_plays_14d",
+    "sum_daily_unique_songs_14d",
+    "completed_plays_14d",
+    "short_plays_14d",
+    "active_days_30d",
+    "total_plays_30d",
+    "sum_daily_unique_songs_30d",
+    "completed_plays_30d",
+    "short_plays_30d",
+    "listening_hours_7d",
+    "completion_rate_7d",
+    "skip_rate_7d",
+    "listening_hours_14d",
+    "completion_rate_14d",
+    "skip_rate_14d",
+    "listening_hours_30d",
+    "completion_rate_30d",
+    "skip_rate_30d",
+    "previous_7d_plays",
+    "previous_7d_hours",
+    "plays_change_7d",
+    "hours_change_7d",
+    "listened_last_30d",
+    "listening_recency",
+    "payment_plan_days",
+    "actual_amount_paid",
+    "is_auto_renew",
+    "days_to_expiry",
+    "city",
+    "registered_via",
+    "registration_tenure_days",
+    "has_transaction",
+    "has_member"
+  ],
+  "spark_version": "3.5.3",
+  "default_parallelism": 10,
+  "timings": {
+    "elapsed_to_feature_table_s": 361.3,
+    "manual_lr_s": 74.6,
+    "rf_tuning_fit_s": 81.8,
+    "gbt_tuning_fit_s": 73.0
+  },
+  "lr_weights": [
+    0.42175870021956424,
+    -0.11156114426915896,
+    -0.06714374626665971,
+    -0.06377696879031895,
+    -0.062033111097397474,
+    -0.049544262903680095,
+    -0.07766948458492394,
+    -0.01909935219270509,
+    -0.015345006355673861,
+    -0.019552203443267354,
+    -0.009749661253075154,
+    -0.08176911877223283,
+    0.04142711178088914,
+    0.04015892678020438,
+    0.04234070998544654,
+    0.024351093172796472,
+    -0.06023845762454789,
+    -0.0632826053144593,
+    -0.024945249973970553,
+    -0.016208379811131907,
+    -0.023305488894634494,
+    -0.007131685883372562,
+    0.0280452520311156,
+    0.0732773068185953,
+    -0.0030420423091655656,
+    -0.02266220911373462,
+    0.003275544871109459,
+    0.0956405491152341,
+    0.12425175242734951,
+    0.08522301010440086,
+    0.4334064180066379,
+    0.8145682892450765,
+    0.41919376425915916,
+    -2.513026382622121,
+    0.21897373542749973,
+    0.3957929819226535,
+    -0.14918087183550915,
+    0.081565311258445,
+    0.24931970640162057,
+    0.30831703994845455,
+    1.29124562405595,
+    1.0410370375641294
+  ],
+  "lr_log_cols": [
+    "total_plays_7d",
+    "sum_daily_unique_songs_7d",
+    "completed_plays_7d",
+    "short_plays_7d",
+    "total_plays_14d",
+    "sum_daily_unique_songs_14d",
+    "completed_plays_14d",
+    "short_plays_14d",
+    "total_plays_30d",
+    "sum_daily_unique_songs_30d",
+    "completed_plays_30d",
+    "short_plays_30d",
+    "listening_hours_7d",
+    "listening_hours_14d",
+    "listening_hours_30d",
+    "previous_7d_plays",
+    "previous_7d_hours",
+    "plays_change_7d",
+    "hours_change_7d",
+    "actual_amount_paid"
+  ],
+  "lr_features": [
+    "active_days_7d",
+    "total_plays_7d",
+    "sum_daily_unique_songs_7d",
+    "completed_plays_7d",
+    "short_plays_7d",
+    "active_days_14d",
+    "total_plays_14d",
+    "sum_daily_unique_songs_14d",
+    "completed_plays_14d",
+    "short_plays_14d",
+    "active_days_30d",
+    "total_plays_30d",
+    "sum_daily_unique_songs_30d",
+    "completed_plays_30d",
+    "short_plays_30d",
+    "listening_hours_7d",
+    "completion_rate_7d",
+    "skip_rate_7d",
+    "listening_hours_14d",
+    "completion_rate_14d",
+    "skip_rate_14d",
+    "listening_hours_30d",
+    "completion_rate_30d",
+    "skip_rate_30d",
+    "previous_7d_plays",
+    "previous_7d_hours",
+    "plays_change_7d",
+    "hours_change_7d",
+    "listened_last_30d",
+    "listening_recency",
+    "payment_plan_days",
+    "actual_amount_paid",
+    "is_auto_renew",
+    "days_to_expiry",
+    "city",
+    "registered_via",
+    "registration_tenure_days",
+    "has_transaction",
+    "has_member",
+    "expiry_before_march",
+    "expiry_after_march"
+  ],
+  "lr_train_time_s": 74.6,
+  "lr_iterations": 298,
+  "total_runtime_s": 695.1,
+  "lr_scales": {
+    "active_days_7d": [
+      0.0,
+      7.0
+    ],
+    "total_plays_7d": [
+      0.0,
+      9.32188174670909
+    ],
+    "sum_daily_unique_songs_7d": [
+      0.0,
+      8.684570300824369
+    ],
+    "completed_plays_7d": [
+      0.0,
+      9.321613374385612
+    ],
+    "short_plays_7d": [
+      0.0,
+      8.68946441235669
+    ],
+    "active_days_14d": [
+      0.0,
+      14.0
+    ],
+    "total_plays_14d": [
+      0.0,
+      10.106632457343649
+    ],
+    "sum_daily_unique_songs_14d": [
+      0.0,
+      9.931443128549459
+    ],
+    "completed_plays_14d": [
+      0.0,
+      9.428511581663834
+    ],
+    "short_plays_14d": [
+      0.0,
+      10.020737112586367
+    ],
+    "active_days_30d": [
+      0.0,
+      30.0
+    ],
+    "total_plays_30d": [
+      0.0,
+      10.572521327732806
+    ],
+    "sum_daily_unique_songs_30d": [
+      0.0,
+      10.395344401254501
+    ],
+    "completed_plays_30d": [
+      0.0,
+      10.144510313937575
+    ],
+    "short_plays_30d": [
+      0.0,
+      10.470078954207976
+    ],
+    "listening_hours_7d": [
+      0.0,
+      5.1298987149230735
+    ],
+    "completion_rate_7d": [
+      0.0,
+      1.0
+    ],
+    "skip_rate_7d": [
+      0.0,
+      1.0
+    ],
+    "listening_hours_14d": [
+      0.0,
+      5.820082930352362
+    ],
+    "completion_rate_14d": [
+      0.0,
+      1.0
+    ],
+    "skip_rate_14d": [
+      0.0,
+      1.0
+    ],
+    "listening_hours_30d": [
+      0.0,
+      6.571069789346338
+    ],
+    "completion_rate_30d": [
+      0.0,
+      1.0
+    ],
+    "skip_rate_30d": [
+      0.0,
+      1.0
+    ],
+    "previous_7d_plays": [
+      0.0,
+      9.782223465043089
+    ],
+    "previous_7d_hours": [
+      0.0,
+      5.1298987149230735
+    ],
+    "plays_change_7d": [
+      -9.298992069570746,
+      18.613332031565413
+    ],
+    "hours_change_7d": [
+      -4.853776271313274,
+      9.774954776593763
+    ],
+    "listened_last_30d": [
+      0.0,
+      1.0
+    ],
+    "listening_recency": [
+      1.0,
+      31.0
+    ],
+    "payment_plan_days": [
+      0.0,
+      450.0
+    ],
+    "actual_amount_paid": [
+      0.0,
+      7.601402334583733
+    ],
+    "is_auto_renew": [
+      0.0,
+      1.0
+    ],
+    "days_to_expiry": [
+      -365.0,
+      730.0
+    ],
+    "city": [
+      0.0,
+      22.0
+    ],
+    "registered_via": [
+      0.0,
+      13.0
+    ],
+    "registration_tenure_days": [
+      0.0,
+      4723.0
+    ],
+    "has_transaction": [
+      0.0,
+      1.0
+    ],
+    "has_member": [
+      0.0,
+      1.0
+    ],
+    "expiry_before_march": [
+      0.0,
+      1.0
+    ],
+    "expiry_after_march": [
+      0.0,
+      1.0
+    ]
+  },
+  "lr_threshold": 0.6,
+  "rf_threshold": 0.75,
+  "gbt_threshold": 0.8,
+  "rf_params": {
+    "numTrees": 100,
+    "maxDepth": 10
+  },
+  "gbt_params": {
+    "maxIter": 50,
+    "maxDepth": 5,
+    "stepSize": 0.1
+  },
+  "selected_model": "Tuned Weighted GBT",
+  "split_salt": "churnwatch_split_v1",
+  "sample_salt": "churnwatch_sample_v1"
+}

@@ -1,0 +1,4 @@
+expiry_group,users,churn_rate
+after_march,85647,0.1678
+before_march,16996,0.4974
+march,865793,0.0729
