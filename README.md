@@ -1,7 +1,6 @@
 # ChurnWatch: Distributed Customer Churn Prediction on KKBox
 
-CS 777 Big Data Analytics, Boston University MET.
-Authors: Susan Jia and Dai Phuc Doan.
+Big Data Analytics, Boston University 
 
 ChurnWatch predicts which KKBox music-streaming subscribers will churn, using Apache Spark (PySpark) on Google Cloud Dataproc. The project contains an end-to-end feature pipeline, a **logistic regression written from scratch with PySpark RDD operations** (no `pyspark.ml` / `pyspark.mllib` estimator), and two tuned Spark MLlib tree models (Random Forest, GBT) for comparison.
 
@@ -30,7 +29,8 @@ The data files are not stored in this repository. Download them from Kaggle and 
 |---|---|
 | `ChurnWatch_Integrated_cloud_full.ipynb` | Full pipeline, executed on 100% of the data on Dataproc (outputs included) |
 | `ChurnWatch_Integrated_cloud_pilot.ipynb` | Same code run on a 10% sample (pilot) |
-| `results/` | Output CSVs, `model_config.json` and figures from the full run |
+| `*.csv`, `model_config.json` | Output files of the full run (listed below) |
+| `*.png` | Figures of the full run (listed below) |
 
 The two notebooks contain identical code. They differ only in the first setting `RUN_MODE`.
 
@@ -83,9 +83,9 @@ Results are written to `gs://<your-bucket>/churnwatch/integrated/<RUN_MODE>/outp
 
 The manual LR stopped at its 300-iteration cap (loss 0.6931 to 0.4957, gradient norm 0.016) without meeting the 1e-4 stopping criterion, so we do not call it converged. The most important features in the tree models are `is_auto_renew` and `days_to_expiry`; the 30 listening features carry about 4.5% of the importance.
 
-## Output files (`results/`)
+## Output files (full run)
 
-The `results/` folder holds the output files of the full run:
+The following files in the repository root are the outputs of the full run:
 
 - `model_performance.csv`: final test metrics for all models
 - `default_model_comparison_val.csv`: weighted vs. unweighted default models on the validation set
@@ -95,7 +95,8 @@ The `results/` folder holds the output files of the full run:
 - `lr_loss_history.csv`: training loss, gradient norm and learning rate of the manual LR at each iteration
 - `expiry_diagnostic.csv`: subscription expiry audit
 - `model_config.json`: configuration, parameters and execution times
-- `figures/`: plots (300 DPI PNG): label distribution, listening duration and song completion samples, LR loss curve, default model comparison, confusion matrices and top-10 feature importance
+
+Figures (300 DPI PNG): `churn_distribution.png`, `listening_duration_sample.png`, `song_completion_sample.png`, `manual_lr_loss.png`, `default_models_validation.png`, `confusion_Manual_LR.png`, `confusion_Tuned_Weighted_Random_Forest.png`, `confusion_Tuned_Weighted_GBT.png`, `feature_importance_top10.png`.
 
 ## Notes
 
